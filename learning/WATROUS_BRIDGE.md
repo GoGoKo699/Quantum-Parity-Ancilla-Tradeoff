@@ -2,7 +2,7 @@
 
 A line of qubits holds unknown quantum data. The circuit must return one bit, the sign of a product of local Pauli operators, and leave the state coherent within the observed parity sector. The available initialized sites determine how quickly this can happen.
 
-The educational anchor is John Watrous, *The Theory of Quantum Information*, Cambridge University Press, 2018. Section numbers below follow the author's January 2018 manuscript, which accompanies the book published in April 2018. The author provides the full manuscript and separate chapter PDFs. [Author's manuscript index](https://cs.uwaterloo.ca/~watrous/TQI/) · [Publisher's contents](https://assets.cambridge.org/97811071/80567/toc/9781107180567_toc.pdf)
+For supplementary channel-theoretic reading, use John Watrous, *The Theory of Quantum Information*, Cambridge University Press, 2018. Section numbers below follow the author's January 2018 manuscript, which accompanies the book published in April 2018. The author provides the full manuscript and separate chapter PDFs. [Author's manuscript index](https://cs.uwaterloo.ca/~watrous/TQI/) · [Publisher's contents](https://assets.cambridge.org/97811071/80567/toc/9781107180567_toc.pdf)
 
 Watrous develops the linear-operator, instrument, and channel-discrimination tools. The [circuit](../science/construction.md) develops the probe-and-meter schedule, and the [converse](../science/converse.md) connects the preservation of unknown data to the propagation of branch effects along the path.
 

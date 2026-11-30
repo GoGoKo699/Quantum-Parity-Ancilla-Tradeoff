@@ -1,6 +1,6 @@
 # Project understanding map
 
-The route has **12 background and preliminaries milestones** and **18 narrative and innovation milestones**. The first phase connects parity, instruments, and local gates to the physical depth question. The second follows the routed circuit, the two parts of the converse, and their common layout law. The [Watrous bridge](WATROUS_BRIDGE.md) identifies the source material and the project-specific reasoning.
+The route has **12 background and preliminaries milestones** and **18 narrative and innovation milestones**. The first phase connects parity, instruments, and local gates to the physical depth question. The second follows the routed circuit, the two parts of the converse, and their common layout law. The [Gottesman bridge](GOTTESMAN_BRIDGE.md) gives the shared measurement foundations. The [Watrous bridge](WATROUS_BRIDGE.md) supplies the channel-theoretic background.
 
 | Range | Understanding built |
 | --- | --- |
@@ -370,6 +370,6 @@ The route has **12 background and preliminaries milestones** and **18 narrative 
 
 **Prerequisites.** [M12](#m12-the-complete-operational-question), [M21](#m21-a-layout-that-reaches-the-width-and-depth-law), [M26](#m26-one-witness-for-every-adaptive-branch), [M27](#m27-exactness-with-general-one-site-instruments), [M28](#m28-the-half-error-benchmark), [M29](#m29-verification-and-scope-of-the-comparison).
 
-**Conceptual connection.** The constructive circuit routes bounded-length interactions. The converse shows that a faster branch must either lose too much retained state space or miss information about parity.
+**Conceptual connection.** The constructive circuit routes bounded-length interactions. For a single odd row with no initialized sites, use the first and last rank-one events to obtain the exact two-qubit-layer count. Explain why the destructive folded-patch decision has a different input and output. [Exact row depth](../science/coherent-row-depth.md) · [Gottesman §4.4](GOTTESMAN_BRIDGE.md)
 
 **Source pointers.** [Model and claims](../science/model.md) · [Circuit and proof](../science/construction.md) · [Depth converse](../science/converse.md) · [Resource interpretation](../science/consequences.md) · [Watrous §§ 2.2–2.3 and 3.3](WATROUS_BRIDGE.md#targeted-reading)
