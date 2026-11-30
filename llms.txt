@@ -1,0 +1,19 @@
+# Quantum Parity Ancilla Tradeoff
+
+> An exact nearest-neighbor parity measurement on arbitrary live quantum data, paired with a layout-sensitive quantum-depth lower bound.
+
+## Read the result
+
+- [Overview](README.md) — Scientific question, depth law, circuit and scope.
+- [Model](science/model.md) — Lüders instrument, reference-assisted error, single-site primitives and fixed path.
+- [Construction](science/construction.md) — Sparse cat probes, reversible SWAP routing, measurement records, branch Kraus operators and resources.
+- [Converse](science/converse.md) — Conditional branch rank, forward and backward light cones, Choi support test, and exact extension to weak single-site instruments.
+- [Consequences](science/consequences.md) — Optimal placement, depth-one error benchmark, joint-check coverage and classical latency.
+
+## Study and reproduce
+
+- [Learning route](learning/README.md) — One textbook source and the 30 project milestones.
+- [Verification](verification/README.md) — Finite branch checks and scope.
+- [Related work](references/RELATED_WORK.md) — Inherited ingredients and comparison with prior models.
+
+The target retains the projected n-qubit state, including quantum coherence within each parity sector. The fixed-layout parameter is the longest consecutive run of data sites. The exact converse allows arbitrary single-site instruments. The error threshold of one half is proved for projective readout and resets. Quantum depth treats unrestricted classical coordination separately from the gate and measurement layers.
