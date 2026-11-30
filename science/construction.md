@@ -14,7 +14,7 @@ This uses $`2(n-1)`$ two-qubit gates, one single-qubit measurement, and depth $`
 
 ## Prepare probes at the available sites
 
-For $`a\geq1`$, list the initialized sites as $`c_1<\cdots<c_a`$. Use $`k=\lceil a/2\rceil`$ probes $`p_j=c_{2j-1}`$. Use $`m_j=c_{2j}`$ as a meter between probes $`p_j`$ and $`p_{j+1}`$ for $`1\leq j<k`$. The last initialized site is unused if $`a`$ is even. Prepare the probes in $`\lvert+\rangle`$ and meters in $`\lvert0\rangle`$.
+For $`a\geq1`$, list the initialized sites as $`c_1\lt\cdots\lt c_a`$. Use $`k=\lceil a/2\rceil`$ probes $`p_j=c_{2j-1}`$. Use $`m_j=c_{2j}`$ as a meter between probes $`p_j`$ and $`p_{j+1}`$ for $`1\leq j\leq k-1`$. The last initialized site is unused if $`a`$ is even. Prepare the probes in $`\lvert+\rangle`$ and meters in $`\lvert0\rangle`$.
 
 Route a CNOT from each of the two neighboring probes into each meter. To implement a routed CNOT, swap the control along the path until it is adjacent to the target, apply the CNOT, and reverse the swaps. This is exactly the CNOT on the two designated wires tensored with the identity on the crossed wires. The identity holds even when the crossed wires contain arbitrary data correlated with the probe or the reference. Run all routes from left probes to their right meters in parallel, then all routes from right probes to their left meters in parallel. The intervals within each round are disjoint. Measure the meters in the computational basis, obtaining bits $`e_j`$. This round is empty when $`k=1`$.
 
