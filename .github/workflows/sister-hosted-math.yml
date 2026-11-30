@@ -11,12 +11,12 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 22
     env:
-      CAPTURE_REVISION: c3c9dd103ac8e9836db02c2fcb77919dcb7d642f
+      CAPTURE_REVISION: 38d49d5310fd9102806cedf4c11a9808ae70d0f0
     steps:
       - name: Check out the reviewed source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: c3c9dd103ac8e9836db02c2fcb77919dcb7d642f
+          ref: 38d49d5310fd9102806cedf4c11a9808ae70d0f0
           persist-credentials: false
       - name: Check out the verified public validation helpers
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
