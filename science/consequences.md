@@ -15,7 +15,7 @@ For example, $`\lfloor\sqrt n\rfloor`$ well-spaced ancillas give depth $`\Theta(
 A depth-one quantum procedure meets error $`1/2`$. Draw one shared fair coin to apply either $`I`$ or the product Pauli $`P`$ on the data, and report a second independent fair bit. This implements the parity dephasing of the data and appends an independent bit. On an arbitrary data-reference input, put $`A=\Pi_0\rho\Pi_0`$ and $`B=\Pi_1\rho\Pi_1`$, with identities on the reference understood. The two reported blocks of the difference from the ideal output are $`(A-B)/2`$ and $`(B-A)/2`$. Since $`A`$ and $`B`$ are positive on orthogonal supports, the half trace distance is
 
 ```math
-\tfrac12\|A-B\|_1=\tfrac12(\operatorname{Tr} A+\operatorname{Tr} B)=\tfrac12.
+\tfrac12\|A-B\|_1=\tfrac12(\mathrm{Tr} A+\mathrm{Tr} B)=\tfrac12.
 ```
 
 In the regime $`g>8T+1`$, the converse proves that a depth-$`T`$ projective-readout circuit cannot exceed this accuracy. Dephasing the two sectors takes one layer. Measuring all the data qubits instead yields the parity bit in one round and destroys coherence inside each sector.
