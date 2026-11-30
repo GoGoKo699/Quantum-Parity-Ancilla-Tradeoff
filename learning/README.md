@@ -2,7 +2,7 @@
 
 Start with one question. How quickly can local gates measure the parity of a line of unknown qubits while keeping the state inside the observed parity sector? The circuit uses the spacing of initialized ancillas. The converse explains why adaptive readout alone cannot remove the cost of a long gap.
 
-The educational anchor is John Watrous's *The Theory of Quantum Information* (Cambridge University Press, 2018). The [Watrous bridge](WATROUS_BRIDGE.md) gives targeted sections, notation, a two-qubit example, and the steps from textbook instruments and channel discrimination to the project.
+The common educational anchor is Daniel Gottesman's [*An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation*](https://arxiv.org/abs/0904.2557v1). Read §§2.3 and 4.4 for projective parity readout, controlled-Pauli kickback, and cat-state measurements. The [Gottesman bridge](GOTTESMAN_BRIDGE.md) connects these to sparse placement and the folded-row comparison. The [Watrous bridge](WATROUS_BRIDGE.md) supplies the channel and Choi-operator background for the converse.
 
 | Start here | Scientific path |
 | --- | --- |

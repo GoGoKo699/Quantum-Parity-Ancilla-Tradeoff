@@ -13,6 +13,10 @@ The [circuit](science/construction.md) prepares a cat state across sparse ancill
 
 The [converse](science/converse.md) allows adaptive measurement and reset of the data themselves. A rank-one measurement outside the influence of initialized or previously measured qubits halves the branch’s rank. At depth $`T`$, if $`g>8T+1`$, every branch either loses too much rank or leaves part of the parity invisible to its outcome. With projective readout and reset, this forces at least $`1/2`$ half-diamond error. The exact converse also permits arbitrary single-qubit instruments.
 
+## Exact depth without row ancillas
+
+For an odd row of length $`d`$, [coherent parity on a folded row](science/coherent-row-depth.md) takes exactly $`d+1`$ nearest-neighbor two-qubit layers when the circuit must return arbitrary data on the row. [Quantum-Logical-Y-Readout](https://github.com/GoGoKo699/Quantum-Logical-Y-Readout) shows how an encoded patch can instead report a destructive logical sign with one extra staggered row layer after the ordinary transpose fold. Its cross-row syndrome relies on the supplied codespace and the final measurement record.
+
 ## Read the science
 
 | Question | Where to start |
@@ -25,7 +29,7 @@ The [converse](science/converse.md) allows adaptive measurement and reset of the
 
 ## Learn the project
 
-The [study route](learning/README.md) uses John Watrous’s *The Theory of Quantum Information* (2018) to connect measurement channels, Choi operators and distinguishability to the circuit and converse. Follow the [30 milestones](learning/MILESTONES.md), or use the [reading guide](llms.txt) to go directly to a specific argument.
+The [study route](learning/README.md) uses Daniel Gottesman’s review to connect parity kickback and cat measurements to the circuit. John Watrous’s *The Theory of Quantum Information* (2018) supplies the Choi-operator and channel-discrimination tools for the converse. Follow the [30 milestones](learning/MILESTONES.md), or use the [reading guide](llms.txt) to go directly to a specific argument.
 
 ## Reproduce the finite checks
 

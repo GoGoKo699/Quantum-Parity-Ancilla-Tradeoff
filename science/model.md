@@ -21,7 +21,7 @@ Classical records are perfect. The controller may use them immediately throughou
 For a physical implementation $`\mathcal E`$, define
 
 ```math
-\Delta(\mathcal E)=\tfrac12\|\mathcal E-\mathcal L_P\|_\diamond .
+\Delta(\mathcal E)=\tfrac12\lVert\mathcal E-\mathcal L_P\rVert_\diamond .
 ```
 
 The diamond norm tests the classical bit and returned quantum register together on arbitrary reference extensions. Each parity projector on the $`2^n`$-dimensional data has rank $`2^{n-1}`$.

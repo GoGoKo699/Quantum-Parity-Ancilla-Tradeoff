@@ -10,6 +10,8 @@
 - [Converse](science/converse.md) — Conditional branch rank, forward and backward light cones, Choi support test, and exact extension to weak single-site instruments.
 - [Consequences](science/consequences.md) — Optimal placement, depth-one error benchmark, joint-check coverage and classical latency.
 
+- [Coherent folded-row parity](science/coherent-row-depth.md): exact ancilla-free depth on an odd path.
+
 ## Study and reproduce
 
 - [Learning route](learning/README.md) — One textbook source and the 30 project milestones.
