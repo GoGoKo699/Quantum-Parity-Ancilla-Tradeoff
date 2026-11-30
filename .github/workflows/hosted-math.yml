@@ -47,7 +47,7 @@ jobs:
         run: |
           export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
           prior=
-          for attempt in 1 2 3; do
+          for attempt in $(seq 1 8); do
             destination="$RUNNER_TEMP/hosted-math-$attempt"
             resume=()
             if test -n "$prior"; then
@@ -56,6 +56,7 @@ jobs:
             if node verification/hosted_math/capture_hosted_math.cjs \
               --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" \
               --revision "$CAPTURE_REVISION" --output "$destination" "${resume[@]}"; then
+              mv "$destination" "$RUNNER_TEMP/hosted-math-evidence"
               exit 0
             fi
             if ! python3 -c '
@@ -69,10 +70,15 @@ jobs:
           )
           sys.exit(0 if allowed else 1)
           ' "$destination"; then
+              mv "$destination" "$RUNNER_TEMP/hosted-math-evidence"
               exit 1
             fi
             prior="$destination"
+            if test "$attempt" -lt 8; then
+              sleep "$((8 + attempt * 3))"
+            fi
           done
+          mv "$prior" "$RUNNER_TEMP/hosted-math-evidence"
           exit 1
       - name: Retain exact-source evidence
         if: always()
@@ -81,6 +87,6 @@ jobs:
           name: hosted-math-${{ env.CAPTURE_REVISION }}-${{ github.run_attempt }}
           path: |
             ${{ runner.temp }}/hosted-probe
-            ${{ runner.temp }}/hosted-math-*
+            ${{ runner.temp }}/hosted-math-evidence
           if-no-files-found: warn
           retention-days: 14
