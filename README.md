@@ -15,7 +15,9 @@ The [converse](science/converse.md) allows adaptive measurement and reset of the
 
 ## Exact depth without row ancillas
 
-For an odd row of length $`d`$, [coherent parity on a folded row](science/coherent-row-depth.md) takes exactly $`d+1`$ nearest-neighbor two-qubit layers when the circuit must return arbitrary data on the row. [Quantum-Logical-Y-Readout](https://github.com/GoGoKo699/Quantum-Logical-Y-Readout) shows how an encoded patch can instead report a destructive logical sign with one extra staggered row layer after the ordinary transpose fold. Its cross-row syndrome relies on the supplied codespace and the final measurement record.
+For an odd row of length $`d`$, [coherent parity on a folded row](science/coherent-row-depth.md) takes exactly $`d+1`$ nearest-neighbor two-qubit layers when the circuit must return arbitrary data on the row.
+
+In related work, [Quantum-Logical-Y-Readout](https://github.com/GoGoKo699/Quantum-Logical-Y-Readout) uses one extra staggered row layer after the same fold to recover a logical sign from an encoded patch by terminal measurement. Its cross-row syndrome relies on the codespace and the final measurement record. The [Bell-block comparison](science/coherent-row-depth.md#relation-to-terminal-logical-y-readout) shows why those measurements disturb states inside a fixed parity sector.
 
 ## Read the science
 

@@ -1,6 +1,6 @@
 # From Pauli kickback to a live-row instrument
 
-Daniel Gottesman's *An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation*, [arXiv:0904.2557v1](https://arxiv.org/abs/0904.2557v1), provides the common educational anchor. Read §2.3 for parity readout without resolving the individual components, §3.4 for logical operators modulo stabilizers, and §4.4 for controlled-Pauli kickback and distributed cat measurements.
+Daniel Gottesman's *An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation*, [arXiv:0904.2557v1](https://arxiv.org/abs/0904.2557v1), anchors this study route. Read §2.3 for parity readout without resolving the individual components, §3.4 for logical operators modulo stabilizers, and §4.4 for controlled-Pauli kickback and distributed cat measurements.
 
 In §2.3, follow the two-qubit $`ZZ`$ measurement branch. The same ancilla outcome can arise from different data strings in one parity sector. Derive the projector that leaves their superposition coherent. Then use §4.4 to split the controlled observable among several probes. In the [sparse construction](../science/construction.md), each probe controls a whole block. The probe sweeps and their inverses return all displaced wires to their original sites.
 

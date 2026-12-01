@@ -16,6 +16,10 @@ Delfosse, Beverland and Tremblay prove cut-based depth lower bounds for Clifford
 
 [Quantum Local Syndrome Compression](https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression) uses local stabilizer products and routed meters to recover a toric code syndrome under sparse faults. The fixed circuit analysis there counts terminal pointers and relies on the sparse-error input model. The present purity and rank argument applies to fully arbitrary quantum inputs and adaptive reset. [Pinned circuit analysis](https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/a16366fbd11ae717fd009392eee122caf5848f1c/science/circuits.md)
 
+## Terminal logical readout after the fold
+
+[Quantum-Logical-Y-Readout](https://github.com/GoGoKo699/Quantum-Logical-Y-Readout) uses staggered Bell measurements to obtain cross-row syndrome information from an encoded patch after the ordinary transpose fold. The circuit consumes the patch and reports a classical logical sign. The [Bell-block comparison](../science/coherent-row-depth.md#relation-to-terminal-logical-y-readout) shows that even if the measured qubits were returned and the extra Bell outcome discarded, the measurement would still disturb states inside a parity sector.
+
 ## Measurement and distance
 
 Watrous supplies the language of completely positive maps, Choi operators, and channel discrimination. The Choi test in the converse uses those standard representations to check both preservation of the selected quantum sector and the classical parity label. [Watrous, Chapters 2–3](https://cs.uwaterloo.ca/~watrous/TQI/)
